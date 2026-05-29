@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aida あいだ</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <!-- Login view -->
+    <div id="loginView" class="view">
+        <div class="logo-block">
+            <div class="logo-title">AIDA</div>
+            <div class="logo-ja">あいだ</div>
+        </div>
+        <p class="tagline">Easy way add Song to discord</p>
+        <button id="loginBtn" class="btn-discord">
+            <svg width="18" height="18" viewBox="0 0 71 55" fill="none"><path d="M60.1 4.9A58.6 58.6 0 0 0 45.5.7a40.8 40.8 0 0 0-1.8 3.7 54.2 54.2 0 0 0-16.3 0A40.8 40.8 0 0 0 25.6.7 58.5 58.5 0 0 0 11 4.9C1.6 18.7-1 32.2.3 45.5a59 59 0 0 0 18 9.1 44.5 44.5 0 0 0 3.8-6.2 38.3 38.3 0 0 1-6-2.9l1.5-1.1a42 42 0 0 0 36 0l1.5 1.1a38.5 38.5 0 0 1-6 2.9 44.4 44.4 0 0 0 3.8 6.2 58.8 58.8 0 0 0 18-9.1c1.5-15.5-2.6-28.9-10.8-40.6ZM23.7 37.3c-3.5 0-6.4-3.2-6.4-7.2s2.8-7.2 6.4-7.2 6.5 3.2 6.4 7.2c0 4-2.8 7.2-6.4 7.2Zm23.6 0c-3.5 0-6.4-3.2-6.4-7.2s2.8-7.2 6.4-7.2 6.5 3.2 6.4 7.2c0 4-2.8 7.2-6.4 7.2Z" fill="currentColor"/></svg>
+            LOGIN WITH DISCORD
+        </button>
+        <div id="loginStatus" class="status-msg"></div>
+    </div>
+
+    <!-- Main view -->
+    <div id="mainView" class="view hidden">
+        <div class="header">
+            <div class="logo-small">
+                <span id="healthDot" class="health-dot offline" title="checking..."></span>
+                AIDA <span class="logo-ja-sm">あいだ</span> BOT
+            </div>
+            <button id="logoutBtn" class="btn-exit">[Logout]</button>
+        </div>
+        <div id="userInfo" class="user-info"></div>
+
+        <button id="playBtn" class="btn-play">▶ PLAY IN DISCORD</button>
+
+        <div class="auto-row">
+            <span class="auto-label">AUTO</span>
+            <span id="autoCount" class="auto-count">0/10</span>
+            <label class="switch">
+                <input type="checkbox" id="autoToggle">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div id="statusMessage" class="status-msg"></div>
+
+        <div id="queueSection" class="queue-section hidden">
+            <div class="queue-header">
+                <span>// QUEUE</span>
+                <span id="queueMeta" class="queue-meta"></span>
+            </div>
+            <div id="queueList"></div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

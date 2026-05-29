@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Aida あいだ",
+  "version": "2.4",
+  "description": "Stream YouTube to Discord with Aida あいだ",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Aida Discord",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "play-current-tab": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+P",
+        "mac": "Command+Shift+P"
+      },
+      "description": "Send current YouTube tab to Discord"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "storage",
+    "identity",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://api.aida-bot.xyz/*",
+    "*://*.youtube.com/*",
+    "https://discord.com/api/*"
+  ]
+}

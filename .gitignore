@@ -1,0 +1,13 @@
+# build output
+*.zip
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# never commit a build that has the real API key injected
+background.build.js
+popup.build.js

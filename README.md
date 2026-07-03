@@ -1,5 +1,8 @@
 # Aida あいだ — Chrome Extension
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)
+
 A Chrome (Manifest V3) extension that sends the YouTube tab you're watching to the
 **Aida** Discord music bot with one click or a keyboard shortcut (`Ctrl+Shift+P`).
 
@@ -53,3 +56,15 @@ then re-zip and re-upload.
 1. `chrome://extensions` → enable **Developer mode**
 2. **Load unpacked** → select this folder
 3. (For real API calls, replace the `__AIDA_API_KEY__` placeholder first.)
+
+## Related repositories
+
+Part of the **Aida** project:
+
+- 🤖 [aida-discord-bot](https://github.com/mumuhrk/aida-discord-bot) — the Discord music bot + REST API
+- 🌐 [aida-website](https://github.com/mumuhrk/aida-website) — landing page, privacy & terms
+- 🧩 **aida-extension** — this repo (Chrome extension)
+
+## License
+
+[MIT](LICENSE)
